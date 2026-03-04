@@ -1,3 +1,3 @@
 # ECG Releases
 
-Official installer releases for ECG Editor.
+Official installer releases for ECG Document Viewer/Reader.
